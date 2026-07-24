@@ -350,18 +350,33 @@ flex-direction:column;
 .sawiro{
 flex-direction:column;
 align-items:center;
+grid-template-columns:repeat(1,1fr);
+}
+.kuli{
+    flex-direction:column;
+align-items:center;
+grid-template-columns:repeat(1,1fr);
 }
 
 .team{
 width:90%;
 }
 
-
+.man{
+    width:90%;
+}
 
 .team img{
 width:80px;
 height:60px;
 flex-direction:column;
+grid-template-columns:repeat(1,1fr);
+}
+.man img{
+width:80px;
+height:60px;
+flex-direction:column;
+grid-template-columns:repeat(3,1fr);
 }
 
 }
